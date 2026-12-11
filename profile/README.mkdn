@@ -6,7 +6,7 @@ Unleashing Boundless Possibilities!
 
 The Infinity-X Project introduces you to a world of endless customizations and useful Android features.
 
-Project Infinity-X is currently running on Android 16 (Baklava). For more information visit our website - [projectinfinity-x.com](https://projectinfinity-x.com/).
+Project Infinity-X is currently running on Android 17 (Cinnamon Bun). For more information visit our website - [projectinfinity-x.com](https://projectinfinity-x.com/).
 
 - [Manifest](https://github.com/projectinfinity-X/manifest)
 
